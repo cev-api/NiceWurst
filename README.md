@@ -40,137 +40,215 @@ These features are what remains of the original [Wurst7-CevAPI](https://github.c
 
 ### Blocks
 
-- **AutoBuild**: Automatically builds templates after you place a single starter block.
-- **AutoSign**: Instantly writes configured text to every sign you place or edit.
-- **AutoTool**: Auto-equips the fastest applicable tool from your hotbar when breaking a block.
-- **BedBreakAura**: Break all beds around you.
-- **BedrockEscape**: Move through through the bedrock roof/floor with ease.
-- **BuildRandom**: Randomly places blocks around you to create varied builds.
-- **Excavator**: Automatically breaks all blocks in the selected area for fast mining.
-- **HandNoClip**: Interact with blocks behind other blocks.
-- **InstantBunker**: Builds a small defensive bunker around you (requires 57 blocks).
-- **ScaffoldWalk**: Automatically places blocks beneath your feet for safe bridging and walking.
-- **SilkOnly**: Allows you to setup a whitelist of Silk Touch only blocks which prevents you from breaking them without Silk Touch.
-- **TargetPlace**: Places blocks at your crosshair target with smoother and more reliable placement handling.
-- **TemplateTool**: Creates and applies custom AutoBuild templates by scanning existing structures.
-- **MusicAura**: Automatically adjust all music boxes around you.
+* AutoBuild - Builds selected templates after a starter block is placed, with named templates and `.autobuild` command support.
+* AutoSign - Automatically writes configured text to signs as they are placed or edited.
+* AutoTool - Selects the fastest applicable tool and can use tools from the inventory when appropriate.
+* AutoClicker - Performs configurable repeated clicks for selected block or interaction workflows.
+* SpeedNuker - Breaks nearby blocks rapidly, with mining modes, tool switching, left-click activation, and tool-preservation controls.
+* Nuker - Breaks nearby blocks according to configurable range, filters, and mining modes.
+* AirPlace - Places blocks without requiring a directly clickable face.
+* AutoFarm - Automatically farms configured crops and replants them when possible.
+* AutoMine - Automatically mines selected blocks within range.
+* BuildRandom - Places selected blocks with randomized placement for varied builds.
+* BedBreakAura - Finds and breaks beds around the player.
+* Excavator - Breaks blocks throughout a selected area while moving through it.
+* HandNoClip - Interacts with blocks through obstructions and supports targeting boats through walls.
+* InstantBunker - Builds a small defensive bunker around the player.
+* MusicAura - Interacts with nearby note blocks and music-related blocks automatically.
+* ScaffoldWalk - Places blocks beneath the player for safer bridging and walking.
+* SilkOnly - Prevents configured blocks from being broken without Silk Touch.
+* TargetPlace - Places blocks at the selected target with improved placement handling.
+* TemplateTool - Creates and applies AutoBuild templates by scanning structures.
+* SourceFill - Finds nearby water and lava sources, highlights them, and fills them with configured blocks.
+* SuperInstaMine - Uses packet-based mining to break blocks quickly, with pattern, tool, direction, and rendering controls.
+* FastFill - Fills every reachable position in a selected area with a chosen block, with range, speed, replace, air-place, and tool-switch controls.
+* AutoSpawnProofer - Finds nearby spawnable blocks and can place configured light sources, with range, light-level, and ESP settings.
+* AreaNuker - Breaks reachable blocks inside a selected box while moving through it.
+* DuraSwap - Saves mining-tool durability by swapping to a suitable sacrificial item as blocks break while optionally preserving required drops and enchantment behavior.
+* Tillaura - Automatically targets nearby entities for configured interactions.
+* TreeBot - Automatically chops trees and handles the resulting drops.
+* Tunneller - Mines tunnels through blocks according to configurable settings.
+* VeinMiner - Mines connected groups of matching blocks.
+* StairMaker - Builds a continuous diagonal staircase in front of the player, with smooth climbing and optional FastPlace support.
 
 ### Chat
-- **AutoChat**: ChatGPT powered chat bot with your own custom persona and triggers.
-- **Mention**: Play one of the note block sounds whenever your name is mentioned in chat.
-- **NoPlayerChat**: Silence or filter chats.
-- **ForceAllowChats**: Modify your Mojang status to allow chats regardless of region/settings.
 
-### Fun
-
-- **All fun-category hacks**: Enables novelty/visual/motion hacks (e.g., Derp, LSD, MileyCyrus, skin toggles) that produce humorous effects or animations.
+* AutoChat - Provides configurable AI-assisted chat completion with editable prompts and model settings.
+* ClientChatOverlay - Separates client messages from chat and supports routed messages, clickable components, wrapping, chat heads, server username colors, and PixelTwemoji emoji rendering.
+* Mention - Plays a selected sound when the player’s name is mentioned.
+* NoPlayerChat - Filters or silences player chat.
+* ChatSpam - Repeats a configured message or sends messages line by line from a file.
+* CommandSpam - Repeats a configured command or sends commands line by line from a file.
+* PlayerMute - Mutes selected players and provides an in-game player list/editor.
+* ChatTranslator - Translates chat messages using configurable settings.
+* FancyChat - Adds configurable formatting and styling to chat.
 
 ### Movement
 
-- **BunnyHop**: Makes you jump automatically to maintain momentum.
-- **AutoSprint**: Keeps you sprinting without holding the sprint key.
-- **AutoWalk**: Moves you forward continuously without input.
-- **AutoSwim**: Triggers the swimming animation/behavior automatically.
-- **Dolphin**: Causes you to bob up in water like a dolphin for easier aquatic movement.
-- **SafeWalk**: Prevents you from falling off edges.
-- **Sneak**: Automatically keeps you sneaking.
-- **InvWalk**: Allows movement while inventory or other GUIs are open.
+* BunnyHop - Jumps automatically to maintain movement momentum.
+* AutoSprint - Keeps the player sprinting without holding the sprint key.
+* AutoSwim - Automatically triggers swimming movement when appropriate.
+* AutoWalk - Moves forward continuously without holding the movement key.
+* AntiHunger - Reduces hunger loss during movement and actions.
+* BedrockEscape - Finds safer routes through bedrock and assists with boat-based bedrock escape methods.
+* Dolphin - Provides dolphin-like bobbing movement in water.
+* EntityControl - Adds configurable control over rideable entities.
+* InvWalk - Allows movement while inventories and other screens are open.
+* PearlDrop - Drops ender pearls into suitable stasis-chamber locations.
+* SafeWalk - Prevents accidentally walking off block edges.
+* Sneak - Keeps the player sneaking automatically.
+* FastLadder - Speeds up ladder and vine climbing.
+* Fish - Provides configurable movement and control while in water.
+* AntiGeyser - Cancels the upward relative motion from Potent Sulfur geysers and can hide their particles.
+* ElytraBounce - Automates the timed jump/fall-flying sequence used for fast elytra highway travel.
+* ElytraPitch - Provides configurable elytra pitch control for more precise flight movement without rockets.
 
 ### Combat
 
-- **AutoRespawn**: Automatically respawns you whenever you die.
-- **AutoTotem**: Automatically moves totems of undying to your off-hand.
-- **AutoLeave**: Automatically leaves the server when your health is critically low.
-- **PearlIntercept**: Automatically throws a pearl in the same place another player throws theirs.
-- **ShieldSwing**: Auto hold shield up and attack through it.
-- **WindChargeKey**: Adds a key-driven wind charge movement utility for fast mobility tech.
+* AntiProjectile - Deflects incoming fireballs and shulker bullets with prediction, range, cooldown, and inventory controls.
+* AttributeSwap - Swaps configured equipment or attributes for selected mechanics, with target-slot restrictions.
+* AutoArmor - Automatically equips better armor from the inventory.
+* AutoPotion - Automatically uses configured potions when needed.
+* AutoLeave - Leaves the server when configured health or danger conditions are reached.
+* AutoRespawn - Automatically respawns after death.
+* AutoSoup - Automatically consumes mushroom stew when needed.
+* AutoTotem - Moves Totems of Undying to the off-hand and can display totem-pop counts.
+* PearlIntercept - Throws a pearl to match another player’s pearl location.
+* ShieldSwing - Keeps a shield raised while allowing configured attacks.
+* WindChargeKey - Provides key-driven wind-charge movement controls.
 
 ### Render
 
-- **BedrockStash**: Shows where there are pockets of space within bedrock to hide things (Use HandNoClip).
-- **Breadcrumbs**: Draws a visible trail showing where you have been.
-- **DurabilityHUD**: Shows your armor and weapon/s as icons with durability %.
-- **ElytraInfo**: On screen display showing info on your flight and durability.
-- **Fullbright**: Forces full brightness so you can see in the dark.
-- **HealthTags**: Shows other players' health values in their nametags.
-- **ItemESP**: Highlights nearby dropped items through terrain.
-- **HideWurst**: Removes all rendering and mixins on the screen to become screenshot/share safe.
-- **HideModMenu**: Hide NiceWurst or other mods entirely from the Mod Menu.
-- **LavaWaterESP**: Highlights only lava and water blocks for easy spotting.
-- **LogoutSpots**: Shows locations where players logged out.
-- **Mapa**: Real world rendered minimap With ESP features.
-- **MeasurementESP**: Draws a precise 1×1 ESP box at a fixed distance along your look direction.
-- **MobESP**: Highlights nearby mobs through walls and obstacles.
-- **MobSearch**: Helps find specific mobs by highlighting matches and supporting queries.
-- **MobSpawnESP**: Highlights areas where mobs can spawn.
-- **MobHealth**: Vanilla style health bar for mobs.
-- **NameTags**: Improves nametag visibility and readability at range.
-- **NewChunks**: Highlights newly generated chunks around you.
-- **NewerNewChunks**: Alternative to NewChunks which aims to work better.
-- **NoBackground**: Removes the dark background behind GUI/inventory screens.
-- **NoFireOverlay**: Removes the fire overlay when you are on fire.
-- **NoShieldOverlay**: Move the shield down to improve your view.
-- **NoVignette**: Removes the dark vignette effect at screen edges.
-- **NoWeather**: Changes or disables client-side weather/time/moon visuals.
-- **Freecam**: Lets you move the camera independently of your player.
-- **OpenWaterESP**: Shows whether you are fishing in open water and outlines the area.
-- **PearlESP**: Highlights thrown ender pearls to track their path and landing area.
-- **PlayerESP**: Highlights nearby players.
-- **PortalESP**: Highlights nearby portals.
-- **Radar**: Displays positions of nearby entities on a radar view.
-- **Search**: Highlights blocks or entities that match a search query.
-- **TrialSpawnerESP**: Highlights trial spawners/vaults with overlays and status info.
-- **TridentESP**: Highlights tridents in the world, with owner-based coloring options.
-- **WardenESP**: Advanced Warden tracking with state labels, attack warnings, danger pulses, and configurable ESP visuals.
-- **Waypoints**: Lets you set and display custom world markers (including deaths).
+* BlockOverlay - Customizes block-selection and mining-progress overlays with independent colors, fill, opacity, pulse, glow, rainbow, and through-wall settings.
+* BarrierESP - Highlights invisible barrier blocks.
+* DamageESP - Shows floating damage numbers with configurable text, fade, opacity, and chat-summary options.
+* DurabilityHUD - Displays armor and held-item durability, including optional enchantment colors.
+* ElytraInfo - Shows flight-related Elytra information and durability.
+* Freecam - Moves the camera independently of the player.
+* Fullbright - Increases client-side brightness for dark areas.
+* HealthTags - Shows health values in player nametags.
+* MobHealth - Displays health information for mobs.
+* MobOwners - Shows ownership information for tamed and ownable entities.
+* NameTags - Improves nametag visibility and readability.
+* NoBackground - Removes dark GUI and inventory backgrounds.
+* NoFireOverlay - Removes the fire overlay while burning.
+* NoShieldOverlay - Moves the shield overlay to improve visibility.
+* NoVignette - Removes the dark screen-edge vignette.
+* NoWeather - Changes or disables client-side weather and time visuals.
+* NoFog - Removes or reduces distance fog.
+* NoOverlay - Removes selected screen overlays.
+* NoPumpkin - Removes the pumpkin overlay while wearing a carved pumpkin.
+* MeasurementESP - Draws a precise measurement box along the look direction.
+* PotESP - Finds suspicious decorated pots and displays their contents with optional alerts.
+* ProjectileESP - Highlights projectiles with owner, type, filtering, and color options.
+* RenderAdjust - Provides configurable client-side rendering adjustments.
+* RoofESP - Highlights usable roof and bedrock-area spaces.
+* SkyBuildESP - Finds high-altitude builds in supported dimensions.
+* SpawnRadius - Displays the world spawn protection radius.
+* StasisDetector - Finds likely ender-pearl stasis chambers and renders them with optional alerts.
+* Trajectories - Shows predicted projectile paths.
+* TrialSpawnerESP - Highlights trial spawners and related trial structures.
+* Viewmodel - Adjusts first-person item position and rendering.
+* Waypoints - Creates and displays world markers, death points, and shared ping locations.
+* SpawnerESP - Highlights ordinary mob spawners with ESP boxes or tracers and shows their mob type and distance.
+* SoundMute - Selectively mutes Minecraft sounds.
+
+### Creative/OP Only
+
+* NBTEditor - Reads, edits, creates, and applies item NBT through a dedicated editor screen with syntax-aware editing, validation, formatting/minification, preset management, and built-in presets.
+* Includes Airstrike+, ArmorStandImages, AutoCommand, AutoDisplays, AutoNames, AutoScoreboard, AutoTexts, AutoTitles, Boom+, ExplosionAura, ForceOPBook, ForceOPSign, ForceTP, HandOfGod, MultiverseAnnihilator, OPServerKillModule, OPplayerTPmodule, UUIDBan, and Voider+. Credits to [Trouser-Streak](https://github.com/etianl/Trouser-Streak/wiki/TrouserOP-Creative-Modules).
+
+### Intelligence
+
+* BedrockStash - Finds usable spaces within bedrock for hiding storage.
+* Breadcrumbs - Tracks and renders the player’s travel path.
+* LivestreamDetector - Detects livestreamers in the player list.
+* LogoutSpots - Marks locations where players disconnected.
+* Mapa - Displays a rendered world map with supported information.
+* NewChunks - Highlights newly generated chunks around the player.
+* NewerNewChunks - Provides an alternative chunk-generation detector with additional classification controls.
+* OppStats - Tracks observed opponent equipment changes and history.
+* SimulationSonar - Detects unusual simulation activity in loaded chunks that may indicate distant or hidden activity.
+* StaffMonitor - Detects staff-related gamemode changes, missing tab-list players, configured staff names, and vanish cycles; includes toast alerts and an Ignore friends setting.
+* TextureRotator - Randomizes, customizes, or disables coordinate-based block texture rotations and offsets.
+* ServerIntel - Replaces CommandScanner with a dashboard for command scans, plugin scans, a safer legacy plugin scan, verbose server fingerprints, manual packet commands, and saved per-server results.
+
+### Tools
+
+* AntiCheatDetect - Identifies common anti-cheat behavior and setback events.
+* CheatDetector - Reports suspicious nearby player movement and combat.
+* EntityCount - Displays per-chunk entity-count labels and thresholds.
+* GameStats - Shows FPS, TPS, ping, play time, packet rate, distances, kills, XP, and session statistics.
+* HideModMenu - Hides selected client entries from the Mod Menu.
+* HideWurst - Removes selected client indicators from the screen.
+* PacketRate - Displays packet rate and can queue or drop packets above a configured limit.
+* UI-Utils - Adds small interface and inventory workflow utilities.
+
+### Fun
+
+* CustomTotem - Replaces Totems of Undying with miniature 3D player models using a selected Minecraft skin, with optional automatic switching to the skin of the last player killed.
+* Derp - Randomizes the player’s server-facing head rotation.
+* FunCreepers - Turns nearby creeper explosions into colorful fireworks and particle effects.
+* HeadRoll - Continuously moves the player’s server-facing head pitch in a nodding motion.
+* LSD - Applies a psychedelic post-processing effect to the game view.
+* MileyCyrus - Automatically toggles sneaking to create a configurable twerking animation.
+* NecoMode - Provides Neco-themed rendering controls with player and mob filtering options.
+* RainbowUI - Applies animated rainbow coloring to the client interface.
+* SkinDerp - Randomly toggles player skin layers on and off.
+* Tired - Continuously changes the player’s server-facing head pitch.
 
 ### Other
 
-- **AdvancedPacketTool**: Log, delay and deny specific packets.
-- **AntiAFK**: Simulates movement to avoid AFK detection.
-- **Anti-ESP Detector**: Informs you of servers modifying blocks around you.
-- **AntiSocial**: Automatically disconnects when players enter your range.
-- **AntiCheatDetect**: Tells you which Anti-Cheat is being used and warns you of setbacks.
-- **AutoFish**: Automates fishing, switching to better rods when found.
-- **AutoLibrarian**: Automates librarian villager training to produce specific enchanted books.
-- **AutoReconnect**: Automatically reconnects after a disconnect.
-- **AutoTrader**: Automates repetitive villager trading interactions to speed up selling/buying loops.
-- **CheatDetector**: Monitors nearby players and reports suspicious movement/combat.
-- **ChorusFruit Hack**: Automatically consumes chorus fruit based on combat or damage triggers, with silent switching and packet optimizations for fast teleports.
-- **ClientChatOverlay**: Lets you separate all Wurst (and other) non-chats from chats.
-- **CommandScanner**: Enumerate server commands.
-- **DamageDetect**: Tells you what damaged you and where in the chat.
-- **FeedAura**: Automatically feeds nearby animals (or allies) when applicable.
-- **GameStats**: Shows FPS, TPS, Ping, Play Time, Packet Rate, Distance Walked, Mob Kills, Player Kills and XP Gained on and on-screen HUD.
-- **LiveStreamDetector**: Scans player list for people live streaming.
-- **MeasurementESP**: Adds a utility measurement overlay for quick visual distance checks.
-- **Navigator**: Keeps core hack navigation/search UI available for quick access.
-- **Panic**: Instantly disables all enabled hacks as an emergency action.
-- **PacketRate**: Tells you your packet rate per second and allows you to limit it.
-- **PerformanceOverlay**: Live stats about how each hack is performing.
-- **PortalGUI**: Enables GUIs inside portals for managing portal interactions.
-- **SafeTP**: Activates a Blink period and sends a teleport command while ensuring safety.
-- **SeedMapperHelper**: UI for my fork of SeedMapper which covers all settings except for debug/dev mode.
-- **SpectatorMonitor**: Monitor for users going in and out of spectator mode.
-- **TooManyHax**: Blocks or restricts unwanted features so you don't accidentally enable risky hacks.
-- **Towny**: Toggle your towns PVP while you're attacking.
-- **UI-Utils**: Adds interface utilities and small workflow improvements for inventory/screen handling.
+* AltGUI - Provides an alternative configurable graphical interface for browsing and configuring features.
+* AntiAFK - Simulates configurable activity to avoid AFK detection.
+* Antisocial - Disconnects when configured players enter range.
+* AutoFish - Automates fishing and can switch to better rods.
+* AutoLibrarian - Automates librarian-villager training for selected enchanted books.
+* AutoReconnect - Reconnects after a disconnect.
+* AutoTrader - Automates repetitive villager trading interactions.
+* ChorusFruit - Automatically consumes configured chorus-fruit variants when selected danger, damage, health, or player-range conditions are met.
+* ClickGUI - Provides the graphical hack and settings interface.
+* DamageDetect - Reports what damaged the player and where it happened.
+* FeedAura - Feeds nearby animals when applicable.
+* GlobalToggle - Provides global settings for ESP/tracer range and source filters, including a player/bot ignore list used by NiceWurst-supported player-alert and display features.
+* InstantCommand - Repeatedly sends a configured command immediately after joining a server.
+* Navigator - Provides searchable feature navigation and keybind management.
+* NBTFilter - Protects against oversized NBT, item, inventory, container, and packet data with configurable safety limits.
+* NoGoZone - Creates persistent protected areas that prevent the player from re-entering selected chunks after leaving them.
+* Panic - Disables enabled hacks as an emergency action.
+* PortalGUI - Allows GUI interaction while inside portals.
+* SafeTP - Uses a temporary Blink period while issuing a teleport command.
+* ShearAura - Shears configured entities and removes configurable equipment such as wolf armor, carpets, harnesses, saddles, and armor.
+* TooManyHax - Restricts risky feature combinations and unwanted features.
+* Towny - Automatically toggles configured Towny PvP commands around player attacks.
+* WebhookAlert - Sends configurable Discord webhook alerts for player and world detections.
+* RemoteEChest - Opens the linked Ender Chest remotely and supports configurable keybinds.
+* XPGUI - Provides an alternative Windows XP-style feature interface.
 
 ### Items
 
-- **AntiDrop**: Prevents accidental dropping of selected items (defaults to weapons/tools/shulker boxes).
-- **AutoDisenchant**: Automatically feeds items into a grindstone to remove enchantments.
-- **AutoDrop**: Automatically discards unwanted items from your inventory.
-- **AutoEat**: Automatically consumes food based on configured hunger/health thresholds.
-- **AutoSteal**: Automatically takes items from opened chests and shulker boxes based on filters.
-- **ChestSearch**: Scans opened chests for matching items and highlights valuable chests.
-- **LootSearch**: Using my fork of SeedMapper you can export loot tables for selected/all structures and then parse that information using the same UI as ChestSearch.
-- **EnchantmentHandler**: Overlays enchantment breakdowns in chest GUIs with quick-take actions.
-- **ItemHandler**: HUD/GUI for inspecting nearby dropped items, selecting pick/reject rules, and tracing.
-- **SignFramePT**: Right-click forwards interactions on item frames or signs to the block behind them (with hold-sneak to interact normally).
-- **SusNoMore**: Instantly reveals suspicious sand and gravel loot on the first brush and auto-breaks blocks to save durability and time.
-- **QuickShulker**: Quickly dump your inventory or a chest to a shulker by auto placing, filling and breaking.
-- **XCarry**: Keeps extra inventory slots usable by preventing normal container-close behavior.
+* AntiBreak - Prevents damageable tools from being used below a configurable durability threshold.
+* AntiDrop - Prevents accidental drops of selected items and blocks queued drop-key presses.
+* AutoDisenchant - Feeds items into a grindstone to remove enchantments.
+* AutoDrop - Discards unwanted inventory items, including an optional packet-only mode.
+* AutoEat - Eats automatically at configured hunger or health thresholds, with controls for flying, targets, and walls.
+* AutoLoot - Upgrades armor and equipment from valuable drops and optionally from opened chests and shulker boxes.
+* AutoSwitch - Automatically switches to the best suitable item for an action.
+* AutoSteal - Takes matching items from opened chests and shulker boxes.
+* ChestSearch - Searches opened containers for matching items and highlights useful containers.
+* EnchantmentHandler - Displays enchantment breakdowns in container screens, tooltips, and Chest Search results.
+* InventorySorter - Sorts and stacks items in containers or the player inventory.
+* ItemHandler - Provides a HUD and GUI for inspecting nearby dropped items and entity/item ownership data.
+* JoinDrop - Drops selected item types shortly after joining a server.
+* LootSearch - Exports and searches structure loot-table information through the SeedMapper interface.
+* LootSorter - Automatically sorts items between selected source and destination containers using configurable categories, exact-item rules, custom filters, pathfinding, and saved layouts.
+* QuickShulker - Places, fills, and breaks shulkers to move inventory quickly.
+* RemoteEChest - Opens an Ender Chest remotely without a physical chest.
+* Restock - Refills configured inventory and hotbar items from storage.
+* SignFramePT - Forwards interactions through item frames or signs to the block behind them.
+* SusNoMore - Reveals suspicious sand and gravel loot and can automatically break it.
+* UseItemSpam - Repeatedly uses selected item types with configurable delays and modes.
+* XCarry - Keeps the extra crafting-grid slots usable and can empty them safely.
 
 ### AltGUI
 
